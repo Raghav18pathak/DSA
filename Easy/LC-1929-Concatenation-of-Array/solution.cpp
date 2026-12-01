@@ -10,11 +10,10 @@ using namespace std;
 class Solution {
 public:
     vector<int> getConcatenation(vector<int>& nums) {
-        vector<int> ans;
-        for(int i = 1 ; i <= 2 ; i++){
-            for(int j = 0 ; j < nums.size() ; j++){
-                ans.push_back(nums[j]);
-            }
+        vector<int> ans(2*nums.size());
+        for(int j = 0 ; j < nums.size() ; j++){
+            ans[j]=nums[j];
+            ans[nums.size()+j]=nums[j];
         }
     return ans;
     }
