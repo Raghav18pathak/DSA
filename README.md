@@ -2,7 +2,7 @@
 DSA mastering journey
 
 <!-- DSA-TABLE-START -->
-Summary: 81 solved (Easy: 31, Medium: 38, Hard: 5, Basic: 2)
+Summary: 82 solved (Easy: 32, Medium: 38, Hard: 5, Basic: 2)
 
 | # | Problem | Platform | Difficulty | Solution |
 | --- | --- | --- | --- | --- |
@@ -87,4 +87,5 @@ Summary: 81 solved (Easy: 31, Medium: 38, Hard: 5, Basic: 2)
 | 79 | [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | LeetCode | Easy | [Solution](./Easy/LC-0094-Binary-Tree-Inorder-Traversal/solution.cpp) |
 | 80 | [493. Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | LeetCode | Hard | [Solution](./Hard/LC-0493-Reverse-Pairs/solution.cpp) |
 | 81 | [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | LeetCode | Easy | [Solution](./Easy/LC-1929-Concatenation-of-Array/solution.cpp) |
+| 82 | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | LeetCode | Easy | [Solution](./Easy/LC-0217-Contains-Duplicate/solution.cpp) |
 <!-- DSA-TABLE-END -->
