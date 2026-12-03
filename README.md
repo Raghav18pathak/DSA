@@ -2,7 +2,7 @@
 DSA mastering journey
 
 <!-- DSA-TABLE-START -->
-Summary: 82 solved (Easy: 32, Medium: 38, Hard: 5, Basic: 2)
+Summary: 83 solved (Easy: 33, Medium: 38, Hard: 5, Basic: 2)
 
 | # | Problem | Platform | Difficulty | Solution |
 | --- | --- | --- | --- | --- |
@@ -88,4 +88,5 @@ Summary: 82 solved (Easy: 32, Medium: 38, Hard: 5, Basic: 2)
 | 80 | [493. Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | LeetCode | Hard | [Solution](./Hard/LC-0493-Reverse-Pairs/solution.cpp) |
 | 81 | [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | LeetCode | Easy | [Solution](./Easy/LC-1929-Concatenation-of-Array/solution.cpp) |
 | 82 | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | LeetCode | Easy | [Solution](./Easy/LC-0217-Contains-Duplicate/solution.cpp) |
+| 83 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | LeetCode | Easy | [Solution](./Easy/LC-0027-Remove-Element/solution.cpp) |
 <!-- DSA-TABLE-END -->
