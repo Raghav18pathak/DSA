@@ -2,7 +2,7 @@
 DSA mastering journey
 
 <!-- DSA-TABLE-START -->
-Summary: 84 solved (Easy: 33, Medium: 39, Hard: 5, Basic: 2)
+Summary: 85 solved (Easy: 33, Medium: 40, Hard: 5, Basic: 2)
 
 | # | Problem | Platform | Difficulty | Solution |
 | --- | --- | --- | --- | --- |
@@ -90,4 +90,5 @@ Summary: 84 solved (Easy: 33, Medium: 39, Hard: 5, Basic: 2)
 | 82 | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | LeetCode | Easy | [Solution](./Easy/LC-0217-Contains-Duplicate/solution.cpp) |
 | 83 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | LeetCode | Easy | [Solution](./Easy/LC-0027-Remove-Element/solution.cpp) |
 | 84 | [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | LeetCode | Medium | [Solution](./Medium/LC-0049-Group-Anagrams/solution.cpp) |
+| 85 | [912. Sort an Array](https://leetcode.com/problems/sort-an-array/) | LeetCode | Medium | [Solution](./Medium/LC-0912-Sort-an-Array/solution.cpp) |
 <!-- DSA-TABLE-END -->
